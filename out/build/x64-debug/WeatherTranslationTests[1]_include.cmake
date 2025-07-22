@@ -1,0 +1,5 @@
+if(EXISTS "C:/Users/Evan/Desktop/WeatherTranslation/out/build/x64-debug/WeatherTranslationTests[1]_tests.cmake")
+  include("C:/Users/Evan/Desktop/WeatherTranslation/out/build/x64-debug/WeatherTranslationTests[1]_tests.cmake")
+else()
+  add_test(WeatherTranslationTests_NOT_BUILT WeatherTranslationTests_NOT_BUILT)
+endif()
