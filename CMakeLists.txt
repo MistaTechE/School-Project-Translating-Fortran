@@ -25,7 +25,7 @@ add_library(weatherlib
 
 # Main app executable
 add_executable(WeatherTranslation
-    main.cpp
+    C:\Users\Evan\Desktop\WeatherTranslation\Main.cpp
 )
 target_link_libraries(WeatherTranslation weatherlib)
 
