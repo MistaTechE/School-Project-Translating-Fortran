@@ -18,3 +18,13 @@
 134	176	7749283116910662	lib/gtest_main.lib	330b43d6b41903cf
 1025	1442	7749289482834854	WeatherTranslationTests.exe	87ba4f301844ed0d
 1025	1442	7749289482834854	WeatherTranslationTests[1]_tests.cmake	87ba4f301844ed0d
+23	767	7749295052251680	CMakeFiles/weatherlib.dir/Weather.cpp.obj	299cc312203eaeaa
+768	860	7749295059705655	weatherlib.lib	cf8ebc5386a6c62d
+30	1183	7749295052321687	_deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.obj	34d012cfbc110d1e
+37	1216	7749295052391710	CMakeFiles/WeatherTranslationTests.dir/tests/test_main.cpp.obj	1098a29cb8ad4ffb
+13	2273	7749295052141693	_deps/googletest-build/googletest/CMakeFiles/gtest.dir/src/gtest-all.cc.obj	f31a34bdda6c2302
+2273	2359	7749295074749351	lib/gtest.lib	f3850a32530ab08e
+2359	2395	7749295075608659	lib/gtest_main.lib	330b43d6b41903cf
+2395	2685	7749295078796232	WeatherTranslationTests.exe	87ba4f301844ed0d
+2395	2685	7749295078796232	WeatherTranslationTests[1]_tests.cmake	87ba4f301844ed0d
+2395	2685	7749295078796232	C:/Users/Evan/Desktop/WeatherTranslation/out/build/x64-debug/WeatherTranslationTests[1]_tests.cmake	87ba4f301844ed0d
