@@ -1,2 +1,6 @@
 # ninja log v6
 8	1033	7749263577004592	CMakeFiles/WeatherTranslation.dir/Main.cpp.obj	7ca72a2419d106b2
+12	561	7749281933148644	CMakeFiles/weatherlib.dir/Weather.cpp.obj	b7f94fbcda8ce096
+563	632	7749281938723262	weatherlib.lib	cf8ebc5386a6c62d
+17	768	7749281933280045	CMakeFiles/WeatherTranslation.dir/Main.cpp.obj	b19031662984ec11
+768	1145	7749281940779542	WeatherTranslation.exe	7a532079ed90476f

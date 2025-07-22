@@ -1,6 +1,6 @@
-#tests will go here
+//tests will go here
 #include <gtest/gtest.h>
-#include "Weather.h"
+#include "C:\Users\Evan\Desktop\WeatherTranslation\Weather.h"
 
 
 TEST(WeatherTest, AverageHighCalculation) {
