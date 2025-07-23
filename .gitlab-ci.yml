@@ -32,7 +32,8 @@ test:
   script:
     - cd build
     - ctest --output-on-failure || true
-    - gcovr --gcov-ignore-parse-errors -r ../ --xml -o coverage.xml
+    - gcovr --gcov-ignore-parse-errors -r ../ --xml -o coverage.xml 
+    - gzip -d cobertura-coverage.xml.gz 
     - gcovr -r ../ --txt 
     - ls -l coverage.xml 
     - cat coverage.xml
