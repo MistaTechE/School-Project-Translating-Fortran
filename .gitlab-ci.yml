@@ -5,9 +5,10 @@ stages:
   - test
 
 before_script:
-  - apt-get update && apt-get install -y cmake lcov python3-pip
-  - pip3 install --upgrade gcovr 
-  - apt-get update && apt-get install -y cmake lcov gcovr g++ libgtest-dev
+  - apt-get update && apt-get install -y cmake lcov gcovr g++ libgtest-dev python3-pip python3-venv
+  - python3 -m venv venv
+  - source venv/bin/activate
+  - pip install --upgrade gcovr
 
 
 build:
@@ -16,7 +17,6 @@ build:
     - mkdir -p build
     - cd build
     - cmake -DCMAKE_BUILD_TYPE=Debug .. 
-    - cmake ..
     - cmake --build .
   artifacts:
     paths:
