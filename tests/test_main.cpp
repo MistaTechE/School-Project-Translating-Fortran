@@ -31,7 +31,7 @@ TEST(WeatherTest, MinLowTemp) {
     EXPECT_EQ(w.find_weekly_fahrenheit_low_temp(), 69);
 }
 
-TEST(WeatherTest, DescriptionIsCorrect) {
+TEST(WeatherTest, DescriptionPartlyCloudy) {
     std::array<int, 7> fh = { 78, 76, 80, 82, 85, 79, 75 };
     std::array<int, 7> fl = { 75, 70, 75, 76, 75, 70, 69 };
     Weather w(fh, fl, 9, 'P');
@@ -40,13 +40,13 @@ TEST(WeatherTest, DescriptionIsCorrect) {
     EXPECT_EQ(w.get_description(), "PARTLY CLOUDY");
 }
 
-TEST(WeatherTest, DescriptionSunny) {
+TEST(WeatherTest, DescriptionCloudy) {
     Weather w({ 78,76,80,82,85,79,75 }, { 75,70,75,76,75,70,69 }, 10, 'C');
     w.determine_description();
     EXPECT_EQ(w.get_description(), "CLOUDY");
 }
 
-TEST(WeatherTest, DescriptionSunny) {
+TEST(WeatherTest, DescriptionClear) {
     Weather w({ 78,76,80,82,85,79,75 }, { 75,70,75,76,75,70,69 }, 10, 'N');
     w.determine_description();
     EXPECT_EQ(w.get_description(), "CLEAR");
@@ -58,7 +58,7 @@ TEST(WeatherTest, DescriptionSunny) {
     EXPECT_EQ(w.get_description(), "SUNNY");
 }
 
-TEST(WeatherTest, DescriptionSunny) {
+TEST(WeatherTest, DescriptionDoesNotMatchOptions) {
     Weather w({ 78,76,80,82,85,79,75 }, { 75,70,75,76,75,70,69 }, 10, 'E');
     w.determine_description();
     EXPECT_EQ(w.get_description(), "UNKNOWN");
@@ -88,3 +88,33 @@ TEST(WeatherTest, DisplayTodayWeatherOutput) {
     EXPECT_NE(output.find("High: 78"), std::string::npos);
     EXPECT_NE(output.find("Low: 75"), std::string::npos);
 }
+
+TEST(WeatherTest, DisplayWeeklyWeatherOutput) {
+    std::array<int, 7> fh = { 78, 76, 80, 82, 85, 79, 75 };
+    std::array<int, 7> fl = { 75, 70, 75, 76, 75, 70, 69 };
+    Weather w(fh, fl, 9, 'P');
+
+    std::ostringstream buffer;
+    std::streambuf* old = std::cout.rdbuf(buffer.rdbuf());
+
+    w.display_weekly_weather();
+
+    std::cout.rdbuf(old);  // restore std::cout
+    std::string output = buffer.str();
+
+    EXPECT_NE(output.find("THE WEEKLY FORECAST"), std::string::npos);
+    EXPECT_NE(output.find("Average Hi:  "), std::string::npos);
+    EXPECT_NE(output.find("Average Low: "), std::string::npos);
+    EXPECT_NE(output.find("Highest Weekly Temperature: 85"), std::string::npos);
+    EXPECT_NE(output.find("Lowest Weekly Temperature:  69"), std::string::npos);
+
+    // Check presence of days and temps
+    EXPECT_NE(output.find("Sunday"), std::string::npos);
+    EXPECT_NE(output.find("High: 78"), std::string::npos);
+    EXPECT_NE(output.find("Low: 75"), std::string::npos);
+
+    EXPECT_NE(output.find("Saturday"), std::string::npos);
+    EXPECT_NE(output.find("High: 75"), std::string::npos);
+    EXPECT_NE(output.find("Low: 69"), std::string::npos);
+}
+
