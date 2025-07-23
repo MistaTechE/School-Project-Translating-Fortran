@@ -51,6 +51,7 @@ build cmake_object_order_depends_target_weatherlib: phony || .
 
 build CMakeFiles\weatherlib.dir\Weather.cpp.obj: CXX_COMPILER__weatherlib_unscanned_Debug C$:\Users\Evan\Desktop\WeatherTranslation\Weather.cpp || cmake_object_order_depends_target_weatherlib
   FLAGS = /DWIN32 /D_WINDOWS /W3 /GR /EHsc --coverage /MDd /Ob0 /Od /RTC1 -std:c++17
+  INCLUDES = -IC:\Users\Evan\Desktop\WeatherTranslation
   OBJECT_DIR = CMakeFiles\weatherlib.dir
   OBJECT_FILE_DIR = CMakeFiles\weatherlib.dir
   TARGET_COMPILE_PDB = CMakeFiles\weatherlib.dir\weatherlib.pdb
@@ -85,6 +86,7 @@ build cmake_object_order_depends_target_WeatherTranslation: phony || cmake_objec
 
 build CMakeFiles\WeatherTranslation.dir\Main.cpp.obj: CXX_COMPILER__WeatherTranslation_unscanned_Debug C$:\Users\Evan\Desktop\WeatherTranslation\Main.cpp || cmake_object_order_depends_target_WeatherTranslation
   FLAGS = /DWIN32 /D_WINDOWS /W3 /GR /EHsc --coverage /MDd /Ob0 /Od /RTC1 -std:c++20
+  INCLUDES = -IC:\Users\Evan\Desktop\WeatherTranslation
   OBJECT_DIR = CMakeFiles\WeatherTranslation.dir
   OBJECT_FILE_DIR = CMakeFiles\WeatherTranslation.dir
   TARGET_COMPILE_PDB = CMakeFiles\WeatherTranslation.dir\
@@ -121,7 +123,7 @@ build cmake_object_order_depends_target_WeatherTranslationTests: phony || cmake_
 
 build CMakeFiles\WeatherTranslationTests.dir\tests\test_main.cpp.obj: CXX_COMPILER__WeatherTranslationTests_unscanned_Debug C$:\Users\Evan\Desktop\WeatherTranslation\tests\test_main.cpp || cmake_object_order_depends_target_WeatherTranslationTests
   FLAGS = /DWIN32 /D_WINDOWS /W3 /GR /EHsc --coverage /MDd /Ob0 /Od /RTC1 -std:c++17
-  INCLUDES = -external:IC:\Users\Evan\Desktop\WeatherTranslation\out\build\x64-debug\_deps\googletest-src\googletest\include -external:IC:\Users\Evan\Desktop\WeatherTranslation\out\build\x64-debug\_deps\googletest-src\googletest -external:W0
+  INCLUDES = -IC:\Users\Evan\Desktop\WeatherTranslation -external:IC:\Users\Evan\Desktop\WeatherTranslation\out\build\x64-debug\_deps\googletest-src\googletest\include -external:IC:\Users\Evan\Desktop\WeatherTranslation\out\build\x64-debug\_deps\googletest-src\googletest -external:W0
   OBJECT_DIR = CMakeFiles\WeatherTranslationTests.dir
   OBJECT_FILE_DIR = CMakeFiles\WeatherTranslationTests.dir\tests
   TARGET_COMPILE_PDB = CMakeFiles\WeatherTranslationTests.dir\
@@ -299,7 +301,7 @@ build cmake_object_order_depends_target_gmock: phony || .
 
 build _deps\googletest-build\googlemock\CMakeFiles\gmock.dir\__\googletest\src\gtest-all.cc.obj: CXX_COMPILER__gmock_unscanned_Debug C$:\Users\Evan\Desktop\WeatherTranslation\out\build\x64-debug\_deps\googletest-src\googletest\src\gtest-all.cc || cmake_object_order_depends_target_gmock
   FLAGS = /DWIN32 /D_WINDOWS /W4 /GR  --coverage /MDd /Ob0 /Od /RTC1 -std:c++17 -GS -W4 -WX -wd4251 -wd4275 -nologo -J -D_UNICODE -DUNICODE -DWIN32 -D_WIN32 -DSTRICT -DWIN32_LEAN_AND_MEAN -wd4702 -utf-8 -DGTEST_HAS_PTHREAD=0 -EHsc -D_HAS_EXCEPTIONS=1
-  INCLUDES = -IC:\Users\Evan\Desktop\WeatherTranslation\out\build\x64-debug\_deps\googletest-src\googlemock\include -IC:\Users\Evan\Desktop\WeatherTranslation\out\build\x64-debug\_deps\googletest-src\googlemock -IC:\Users\Evan\Desktop\WeatherTranslation\out\build\x64-debug\_deps\googletest-src\googletest\include -IC:\Users\Evan\Desktop\WeatherTranslation\out\build\x64-debug\_deps\googletest-src\googletest
+  INCLUDES = -IC:\Users\Evan\Desktop\WeatherTranslation -IC:\Users\Evan\Desktop\WeatherTranslation\out\build\x64-debug\_deps\googletest-src\googlemock\include -IC:\Users\Evan\Desktop\WeatherTranslation\out\build\x64-debug\_deps\googletest-src\googlemock -IC:\Users\Evan\Desktop\WeatherTranslation\out\build\x64-debug\_deps\googletest-src\googletest\include -IC:\Users\Evan\Desktop\WeatherTranslation\out\build\x64-debug\_deps\googletest-src\googletest
   OBJECT_DIR = _deps\googletest-build\googlemock\CMakeFiles\gmock.dir
   OBJECT_FILE_DIR = _deps\googletest-build\googlemock\CMakeFiles\gmock.dir\__\googletest\src
   TARGET_COMPILE_PDB = lib\gmockpdb_debug_postfix-NOTFOUND.pdb
@@ -307,7 +309,7 @@ build _deps\googletest-build\googlemock\CMakeFiles\gmock.dir\__\googletest\src\g
 
 build _deps\googletest-build\googlemock\CMakeFiles\gmock.dir\src\gmock-all.cc.obj: CXX_COMPILER__gmock_unscanned_Debug C$:\Users\Evan\Desktop\WeatherTranslation\out\build\x64-debug\_deps\googletest-src\googlemock\src\gmock-all.cc || cmake_object_order_depends_target_gmock
   FLAGS = /DWIN32 /D_WINDOWS /W4 /GR  --coverage /MDd /Ob0 /Od /RTC1 -std:c++17 -GS -W4 -WX -wd4251 -wd4275 -nologo -J -D_UNICODE -DUNICODE -DWIN32 -D_WIN32 -DSTRICT -DWIN32_LEAN_AND_MEAN -wd4702 -utf-8 -DGTEST_HAS_PTHREAD=0 -EHsc -D_HAS_EXCEPTIONS=1
-  INCLUDES = -IC:\Users\Evan\Desktop\WeatherTranslation\out\build\x64-debug\_deps\googletest-src\googlemock\include -IC:\Users\Evan\Desktop\WeatherTranslation\out\build\x64-debug\_deps\googletest-src\googlemock -IC:\Users\Evan\Desktop\WeatherTranslation\out\build\x64-debug\_deps\googletest-src\googletest\include -IC:\Users\Evan\Desktop\WeatherTranslation\out\build\x64-debug\_deps\googletest-src\googletest
+  INCLUDES = -IC:\Users\Evan\Desktop\WeatherTranslation -IC:\Users\Evan\Desktop\WeatherTranslation\out\build\x64-debug\_deps\googletest-src\googlemock\include -IC:\Users\Evan\Desktop\WeatherTranslation\out\build\x64-debug\_deps\googletest-src\googlemock -IC:\Users\Evan\Desktop\WeatherTranslation\out\build\x64-debug\_deps\googletest-src\googletest\include -IC:\Users\Evan\Desktop\WeatherTranslation\out\build\x64-debug\_deps\googletest-src\googletest
   OBJECT_DIR = _deps\googletest-build\googlemock\CMakeFiles\gmock.dir
   OBJECT_FILE_DIR = _deps\googletest-build\googlemock\CMakeFiles\gmock.dir\src
   TARGET_COMPILE_PDB = lib\gmockpdb_debug_postfix-NOTFOUND.pdb
@@ -342,7 +344,7 @@ build cmake_object_order_depends_target_gmock_main: phony || .
 
 build _deps\googletest-build\googlemock\CMakeFiles\gmock_main.dir\__\googletest\src\gtest-all.cc.obj: CXX_COMPILER__gmock_main_unscanned_Debug C$:\Users\Evan\Desktop\WeatherTranslation\out\build\x64-debug\_deps\googletest-src\googletest\src\gtest-all.cc || cmake_object_order_depends_target_gmock_main
   FLAGS = /DWIN32 /D_WINDOWS /W4 /GR  --coverage /MDd /Ob0 /Od /RTC1 -std:c++17 -GS -W4 -WX -wd4251 -wd4275 -nologo -J -D_UNICODE -DUNICODE -DWIN32 -D_WIN32 -DSTRICT -DWIN32_LEAN_AND_MEAN -wd4702 -utf-8 -DGTEST_HAS_PTHREAD=0 -EHsc -D_HAS_EXCEPTIONS=1
-  INCLUDES = -IC:\Users\Evan\Desktop\WeatherTranslation\out\build\x64-debug\_deps\googletest-src\googlemock\include -IC:\Users\Evan\Desktop\WeatherTranslation\out\build\x64-debug\_deps\googletest-src\googlemock -IC:\Users\Evan\Desktop\WeatherTranslation\out\build\x64-debug\_deps\googletest-src\googletest\include -IC:\Users\Evan\Desktop\WeatherTranslation\out\build\x64-debug\_deps\googletest-src\googletest
+  INCLUDES = -IC:\Users\Evan\Desktop\WeatherTranslation -IC:\Users\Evan\Desktop\WeatherTranslation\out\build\x64-debug\_deps\googletest-src\googlemock\include -IC:\Users\Evan\Desktop\WeatherTranslation\out\build\x64-debug\_deps\googletest-src\googlemock -IC:\Users\Evan\Desktop\WeatherTranslation\out\build\x64-debug\_deps\googletest-src\googletest\include -IC:\Users\Evan\Desktop\WeatherTranslation\out\build\x64-debug\_deps\googletest-src\googletest
   OBJECT_DIR = _deps\googletest-build\googlemock\CMakeFiles\gmock_main.dir
   OBJECT_FILE_DIR = _deps\googletest-build\googlemock\CMakeFiles\gmock_main.dir\__\googletest\src
   TARGET_COMPILE_PDB = lib\gmock_mainpdb_debug_postfix-NOTFOUND.pdb
@@ -350,7 +352,7 @@ build _deps\googletest-build\googlemock\CMakeFiles\gmock_main.dir\__\googletest\
 
 build _deps\googletest-build\googlemock\CMakeFiles\gmock_main.dir\src\gmock-all.cc.obj: CXX_COMPILER__gmock_main_unscanned_Debug C$:\Users\Evan\Desktop\WeatherTranslation\out\build\x64-debug\_deps\googletest-src\googlemock\src\gmock-all.cc || cmake_object_order_depends_target_gmock_main
   FLAGS = /DWIN32 /D_WINDOWS /W4 /GR  --coverage /MDd /Ob0 /Od /RTC1 -std:c++17 -GS -W4 -WX -wd4251 -wd4275 -nologo -J -D_UNICODE -DUNICODE -DWIN32 -D_WIN32 -DSTRICT -DWIN32_LEAN_AND_MEAN -wd4702 -utf-8 -DGTEST_HAS_PTHREAD=0 -EHsc -D_HAS_EXCEPTIONS=1
-  INCLUDES = -IC:\Users\Evan\Desktop\WeatherTranslation\out\build\x64-debug\_deps\googletest-src\googlemock\include -IC:\Users\Evan\Desktop\WeatherTranslation\out\build\x64-debug\_deps\googletest-src\googlemock -IC:\Users\Evan\Desktop\WeatherTranslation\out\build\x64-debug\_deps\googletest-src\googletest\include -IC:\Users\Evan\Desktop\WeatherTranslation\out\build\x64-debug\_deps\googletest-src\googletest
+  INCLUDES = -IC:\Users\Evan\Desktop\WeatherTranslation -IC:\Users\Evan\Desktop\WeatherTranslation\out\build\x64-debug\_deps\googletest-src\googlemock\include -IC:\Users\Evan\Desktop\WeatherTranslation\out\build\x64-debug\_deps\googletest-src\googlemock -IC:\Users\Evan\Desktop\WeatherTranslation\out\build\x64-debug\_deps\googletest-src\googletest\include -IC:\Users\Evan\Desktop\WeatherTranslation\out\build\x64-debug\_deps\googletest-src\googletest
   OBJECT_DIR = _deps\googletest-build\googlemock\CMakeFiles\gmock_main.dir
   OBJECT_FILE_DIR = _deps\googletest-build\googlemock\CMakeFiles\gmock_main.dir\src
   TARGET_COMPILE_PDB = lib\gmock_mainpdb_debug_postfix-NOTFOUND.pdb
@@ -358,7 +360,7 @@ build _deps\googletest-build\googlemock\CMakeFiles\gmock_main.dir\src\gmock-all.
 
 build _deps\googletest-build\googlemock\CMakeFiles\gmock_main.dir\src\gmock_main.cc.obj: CXX_COMPILER__gmock_main_unscanned_Debug C$:\Users\Evan\Desktop\WeatherTranslation\out\build\x64-debug\_deps\googletest-src\googlemock\src\gmock_main.cc || cmake_object_order_depends_target_gmock_main
   FLAGS = /DWIN32 /D_WINDOWS /W4 /GR  --coverage /MDd /Ob0 /Od /RTC1 -std:c++17 -GS -W4 -WX -wd4251 -wd4275 -nologo -J -D_UNICODE -DUNICODE -DWIN32 -D_WIN32 -DSTRICT -DWIN32_LEAN_AND_MEAN -wd4702 -utf-8 -DGTEST_HAS_PTHREAD=0 -EHsc -D_HAS_EXCEPTIONS=1
-  INCLUDES = -IC:\Users\Evan\Desktop\WeatherTranslation\out\build\x64-debug\_deps\googletest-src\googlemock\include -IC:\Users\Evan\Desktop\WeatherTranslation\out\build\x64-debug\_deps\googletest-src\googlemock -IC:\Users\Evan\Desktop\WeatherTranslation\out\build\x64-debug\_deps\googletest-src\googletest\include -IC:\Users\Evan\Desktop\WeatherTranslation\out\build\x64-debug\_deps\googletest-src\googletest
+  INCLUDES = -IC:\Users\Evan\Desktop\WeatherTranslation -IC:\Users\Evan\Desktop\WeatherTranslation\out\build\x64-debug\_deps\googletest-src\googlemock\include -IC:\Users\Evan\Desktop\WeatherTranslation\out\build\x64-debug\_deps\googletest-src\googlemock -IC:\Users\Evan\Desktop\WeatherTranslation\out\build\x64-debug\_deps\googletest-src\googletest\include -IC:\Users\Evan\Desktop\WeatherTranslation\out\build\x64-debug\_deps\googletest-src\googletest
   OBJECT_DIR = _deps\googletest-build\googlemock\CMakeFiles\gmock_main.dir
   OBJECT_FILE_DIR = _deps\googletest-build\googlemock\CMakeFiles\gmock_main.dir\src
   TARGET_COMPILE_PDB = lib\gmock_mainpdb_debug_postfix-NOTFOUND.pdb
@@ -463,7 +465,7 @@ build cmake_object_order_depends_target_gtest: phony || .
 
 build _deps\googletest-build\googletest\CMakeFiles\gtest.dir\src\gtest-all.cc.obj: CXX_COMPILER__gtest_unscanned_Debug C$:\Users\Evan\Desktop\WeatherTranslation\out\build\x64-debug\_deps\googletest-src\googletest\src\gtest-all.cc || cmake_object_order_depends_target_gtest
   FLAGS = /DWIN32 /D_WINDOWS /W4 /GR  --coverage /MDd /Ob0 /Od /RTC1 -std:c++17 -GS -W4 -WX -wd4251 -wd4275 -nologo -J -D_UNICODE -DUNICODE -DWIN32 -D_WIN32 -DSTRICT -DWIN32_LEAN_AND_MEAN -wd4702 -utf-8 -DGTEST_HAS_PTHREAD=0 -EHsc -D_HAS_EXCEPTIONS=1
-  INCLUDES = -IC:\Users\Evan\Desktop\WeatherTranslation\out\build\x64-debug\_deps\googletest-src\googletest\include -IC:\Users\Evan\Desktop\WeatherTranslation\out\build\x64-debug\_deps\googletest-src\googletest
+  INCLUDES = -IC:\Users\Evan\Desktop\WeatherTranslation -IC:\Users\Evan\Desktop\WeatherTranslation\out\build\x64-debug\_deps\googletest-src\googletest\include -IC:\Users\Evan\Desktop\WeatherTranslation\out\build\x64-debug\_deps\googletest-src\googletest
   OBJECT_DIR = _deps\googletest-build\googletest\CMakeFiles\gtest.dir
   OBJECT_FILE_DIR = _deps\googletest-build\googletest\CMakeFiles\gtest.dir\src
   TARGET_COMPILE_PDB = lib\gtestpdb_debug_postfix-NOTFOUND.pdb
@@ -498,7 +500,7 @@ build cmake_object_order_depends_target_gtest_main: phony || cmake_object_order_
 
 build _deps\googletest-build\googletest\CMakeFiles\gtest_main.dir\src\gtest_main.cc.obj: CXX_COMPILER__gtest_main_unscanned_Debug C$:\Users\Evan\Desktop\WeatherTranslation\out\build\x64-debug\_deps\googletest-src\googletest\src\gtest_main.cc || cmake_object_order_depends_target_gtest_main
   FLAGS = /DWIN32 /D_WINDOWS /W4 /GR  --coverage /MDd /Ob0 /Od /RTC1 -std:c++17 -GS -W4 -WX -wd4251 -wd4275 -nologo -J -D_UNICODE -DUNICODE -DWIN32 -D_WIN32 -DSTRICT -DWIN32_LEAN_AND_MEAN -wd4702 -utf-8 -DGTEST_HAS_PTHREAD=0 -EHsc -D_HAS_EXCEPTIONS=1
-  INCLUDES = -external:IC:\Users\Evan\Desktop\WeatherTranslation\out\build\x64-debug\_deps\googletest-src\googletest\include -external:IC:\Users\Evan\Desktop\WeatherTranslation\out\build\x64-debug\_deps\googletest-src\googletest -external:W0
+  INCLUDES = -IC:\Users\Evan\Desktop\WeatherTranslation -external:IC:\Users\Evan\Desktop\WeatherTranslation\out\build\x64-debug\_deps\googletest-src\googletest\include -external:IC:\Users\Evan\Desktop\WeatherTranslation\out\build\x64-debug\_deps\googletest-src\googletest -external:W0
   OBJECT_DIR = _deps\googletest-build\googletest\CMakeFiles\gtest_main.dir
   OBJECT_FILE_DIR = _deps\googletest-build\googletest\CMakeFiles\gtest_main.dir\src
   TARGET_COMPILE_PDB = lib\gtest_mainpdb_debug_postfix-NOTFOUND.pdb

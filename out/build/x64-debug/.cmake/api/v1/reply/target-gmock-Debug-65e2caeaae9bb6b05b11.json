@@ -31,7 +31,8 @@
 		"files" : 
 		[
 			"out/build/x64-debug/_deps/googletest-src/googletest/cmake/internal_utils.cmake",
-			"out/build/x64-debug/_deps/googletest-src/googlemock/CMakeLists.txt"
+			"out/build/x64-debug/_deps/googletest-src/googlemock/CMakeLists.txt",
+			"CMakeLists.txt"
 		],
 		"nodes" : 
 		[
@@ -69,6 +70,15 @@
 				"parent" : 4
 			},
 			{
+				"file" : 2
+			},
+			{
+				"command" : 5,
+				"file" : 2,
+				"line" : 13,
+				"parent" : 6
+			},
+			{
 				"command" : 5,
 				"file" : 1,
 				"line" : 75,
@@ -97,19 +107,23 @@
 			"includes" : 
 			[
 				{
-					"backtrace" : 6,
+					"backtrace" : 7,
+					"path" : "C:/Users/Evan/Desktop/WeatherTranslation"
+				},
+				{
+					"backtrace" : 8,
 					"path" : "C:/Users/Evan/Desktop/WeatherTranslation/out/build/x64-debug/_deps/googletest-src/googlemock/include"
 				},
 				{
-					"backtrace" : 6,
+					"backtrace" : 8,
 					"path" : "C:/Users/Evan/Desktop/WeatherTranslation/out/build/x64-debug/_deps/googletest-src/googlemock"
 				},
 				{
-					"backtrace" : 6,
+					"backtrace" : 8,
 					"path" : "C:/Users/Evan/Desktop/WeatherTranslation/out/build/x64-debug/_deps/googletest-src/googletest/include"
 				},
 				{
-					"backtrace" : 6,
+					"backtrace" : 8,
 					"path" : "C:/Users/Evan/Desktop/WeatherTranslation/out/build/x64-debug/_deps/googletest-src/googletest"
 				}
 			],
@@ -118,7 +132,7 @@
 			{
 				"backtraces" : 
 				[
-					7
+					9
 				],
 				"standard" : "17"
 			},

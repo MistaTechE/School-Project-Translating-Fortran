@@ -2,10 +2,10 @@
 	"artifacts" : 
 	[
 		{
-			"path" : "WeatherTranslation.exe"
+			"path" : "WeatherTranslationTests.exe"
 		},
 		{
-			"path" : "WeatherTranslation.pdb"
+			"path" : "WeatherTranslationTests.pdb"
 		}
 	],
 	"backtrace" : 1,
@@ -15,11 +15,12 @@
 		[
 			"add_executable",
 			"target_link_libraries",
-			"set_property"
+			"include_directories"
 		],
 		"files" : 
 		[
-			"CMakeLists.txt"
+			"CMakeLists.txt",
+			"out/build/x64-debug/_deps/googletest-src/googletest/CMakeLists.txt"
 		],
 		"nodes" : 
 		[
@@ -29,19 +30,28 @@
 			{
 				"command" : 0,
 				"file" : 0,
-				"line" : 20,
+				"line" : 45,
 				"parent" : 0
 			},
 			{
 				"command" : 1,
 				"file" : 0,
-				"line" : 23,
+				"line" : 49,
 				"parent" : 0
+			},
+			{
+				"file" : 1
+			},
+			{
+				"command" : 1,
+				"file" : 1,
+				"line" : 150,
+				"parent" : 3
 			},
 			{
 				"command" : 2,
 				"file" : 0,
-				"line" : 27,
+				"line" : 13,
 				"parent" : 0
 			}
 		]
@@ -52,7 +62,24 @@
 			"compileCommandFragments" : 
 			[
 				{
-					"fragment" : "/DWIN32 /D_WINDOWS /W3 /GR /EHsc --coverage /MDd /Ob0 /Od /RTC1 -std:c++20"
+					"fragment" : "/DWIN32 /D_WINDOWS /W3 /GR /EHsc --coverage /MDd /Ob0 /Od /RTC1 -std:c++17"
+				}
+			],
+			"includes" : 
+			[
+				{
+					"backtrace" : 5,
+					"path" : "C:/Users/Evan/Desktop/WeatherTranslation"
+				},
+				{
+					"backtrace" : 2,
+					"isSystem" : true,
+					"path" : "C:/Users/Evan/Desktop/WeatherTranslation/out/build/x64-debug/_deps/googletest-src/googletest/include"
+				},
+				{
+					"backtrace" : 2,
+					"isSystem" : true,
+					"path" : "C:/Users/Evan/Desktop/WeatherTranslation/out/build/x64-debug/_deps/googletest-src/googletest"
 				}
 			],
 			"language" : "CXX",
@@ -60,9 +87,9 @@
 			{
 				"backtraces" : 
 				[
-					3
+					2
 				],
-				"standard" : "20"
+				"standard" : "17"
 			},
 			"sourceIndexes" : 
 			[
@@ -75,9 +102,17 @@
 		{
 			"backtrace" : 2,
 			"id" : "weatherlib::@6890427a1f51a3e7e1df"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "gtest_main::@1ea2dfc0605fe3ab2a3f"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "gtest::@1ea2dfc0605fe3ab2a3f"
 		}
 	],
-	"id" : "WeatherTranslation::@6890427a1f51a3e7e1df",
+	"id" : "WeatherTranslationTests::@6890427a1f51a3e7e1df",
 	"link" : 
 	{
 		"commandFragments" : 
@@ -96,14 +131,24 @@
 				"role" : "libraries"
 			},
 			{
+				"backtrace" : 2,
+				"fragment" : "lib\\gtest_main.lib",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "lib\\gtest.lib",
+				"role" : "libraries"
+			},
+			{
 				"fragment" : "kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib",
 				"role" : "libraries"
 			}
 		],
 		"language" : "CXX"
 	},
-	"name" : "WeatherTranslation",
-	"nameOnDisk" : "WeatherTranslation.exe",
+	"name" : "WeatherTranslationTests",
+	"nameOnDisk" : "WeatherTranslationTests.exe",
 	"paths" : 
 	{
 		"build" : ".",
@@ -124,7 +169,7 @@
 		{
 			"backtrace" : 1,
 			"compileGroupIndex" : 0,
-			"path" : "Main.cpp",
+			"path" : "tests/test_main.cpp",
 			"sourceGroupIndex" : 0
 		}
 	],
