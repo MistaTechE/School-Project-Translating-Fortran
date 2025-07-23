@@ -14,9 +14,16 @@ build:
     - cd build
     - cmake -DCMAKE_BUILD_TYPE=Debug ..
     - cmake --build .
+  artifacts:
+    paths:
+      - build/
+    expire_in: 1 hour
+
 
 test:
   stage: test
+  dependencies:
+    - build
   script:
     - cd build
     - ctest --output-on-failure
