@@ -16,14 +16,13 @@ build:
     - cmake --build .
   artifacts:
     paths:
-      - build/
+      - build
     expire_in: 1 hour
-
+    when: always
 
 test:
   stage: test
-  dependencies:
-    - build
+  needs: [build]
   script:
     - cd build
     - ctest --output-on-failure
@@ -37,3 +36,4 @@ test:
         path: build/coverage.xml
     paths:
       - build/coverage.xml
+
