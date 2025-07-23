@@ -118,3 +118,23 @@ TEST(WeatherTest, DisplayWeeklyWeatherOutput) {
     EXPECT_NE(output.find("Low: 69"), std::string::npos);
 }
 
+TEST(WeatherMainFlowTest, RunsWithoutCrashing) {
+    std::array<int, 7> fh = { 78, 76, 80, 82, 85, 79, 75 };
+    std::array<int, 7> fl = { 75, 70, 75, 76, 75, 70, 69 };
+    int ws = 9;
+    char wc = 'P';
+
+    Weather w(fh, fl, ws, wc);
+    EXPECT_NO_THROW({
+        w.determine_description();
+        w.display_today_weather();
+        w.display_weekly_weather();
+        });
+}
+
+
+TEST(MainExecutionTest, RunsWithoutCrashing) {
+    int ret = system(R"(C:\Users\Evan\Desktop\WeatherTranslation\out\build\x64-debug\WeatherTranslation.exe)");
+    EXPECT_EQ(ret, 0);
+}
+
