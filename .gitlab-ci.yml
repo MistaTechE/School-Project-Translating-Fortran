@@ -27,7 +27,7 @@ test:
   script:
     - cd build
     - ctest --output-on-failure
-    - gcovr -r ../ --xml -o coverage.xml
+    - gcovr --gcov-ignore-parse-errors -r ../ --xml -o coverage.xml
     - gcovr -r ../ --txt
   coverage: '/lines: [0-9]+\.[0-9]+%/'
   artifacts:
