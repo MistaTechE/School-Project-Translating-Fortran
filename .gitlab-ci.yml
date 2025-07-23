@@ -5,7 +5,8 @@ stages:
   - test
 
 before_script:
-  - apt-get update && apt-get install -y cmake lcov gcovr
+  - apt-get update && apt-get install -y cmake lcov python3-pip
+  - pip3 install --upgrade gcovr
 
 build:
   stage: build
