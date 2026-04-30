@@ -1,4 +1,4 @@
-#Coding project for University, designed to develop skills in: 4131.1.1 : understanding the history, formal semantics, and type systems for different programming language types, and applhing techniques for proving language properties and verifying program specifications to enhance the reliability and efficiency of software.
+Coding project for University, designed to develop skills in: 4131.1.1 : understanding the history, formal semantics, and type systems for different programming language types, and applhing techniques for proving language properties and verifying program specifications to enhance the reliability and efficiency of software.
 
 
 ## Weather Program Translation
